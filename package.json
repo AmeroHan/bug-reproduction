@@ -1,0 +1,15 @@
+{
+	"name": "tsrs-tsconfig-lib",
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"check:oxlint": "oxlint --type-aware --type-check",
+		"check:tsc": "pnpm -r check:tsc",
+		"check:tsrs": "pnpm -r check:tsrs",
+		"check:tsrs:fast": "pnpm -r check:tsrs:fast"
+	},
+	"devDependencies": {
+		"oxlint": "catalog:",
+		"tsrs": "catalog:"
+	}
+}

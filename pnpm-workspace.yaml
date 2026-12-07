@@ -1,0 +1,12 @@
+packages:
+  - dependency-package
+  - main-package
+
+catalog:
+  oxlint: 1.96.0
+  typescript: 7.0.2
+  tsrs: 7.1.0-rc.1
+
+minimumReleaseAgeExclude:
+  - oxlint
+  - tsrs

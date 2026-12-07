@@ -1,0 +1,17 @@
+{
+	"name": "@my/main-package",
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"check:tsc": "tsc --noEmit",
+		"check:tsrs": "tsrs --noEmit",
+		"check:tsrs:fast": "tsrs --noEmit --fast"
+	},
+	"dependencies": {
+		"@my/dependency-package": "workspace:*"
+	},
+	"devDependencies": {
+		"tsrs": "catalog:",
+		"typescript": "catalog:"
+	}
+}
